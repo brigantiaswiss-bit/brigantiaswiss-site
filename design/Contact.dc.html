@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>お問い合わせ — BRIGANTIA SWISS</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Noto+Serif+JP:wght@400;600&amp;family=Noto+Sans+JP:wght@400;500&amp;family=Mrs+Saint+Delafield&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F4F1EA}
+a{color:#1B2A44}a:hover{color:#8A6A44}
+</style>
+</helmet>
+<div style="font-family:'Noto Sans JP',sans-serif;color:#1B2A44;background:#F4F1EA;line-height:1.8;font-size:16px">
+
+<header style="background:#1B2A44;color:#F4F1EA">
+<div style="max-width:1200px;margin:0 auto;padding:18px 32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
+<a href="Main.dc.html" style="display:flex;align-items:center;gap:14px;text-decoration:none;color:#F4F1EA">
+<img src="/_blob/918c25d5fc5b9f52cdc9da4032b80c8c" alt="BRIGANTIA グリフィン" style="width:52px;height:46px;object-fit:contain">
+<div style="display:flex;flex-direction:column;line-height:1.2"><span style="font-family:'Cormorant Garamond',serif;font-size:24px;letter-spacing:.18em;font-weight:600">BRIGANTIA</span><span style="font-size:10px;letter-spacing:.4em;color:#B8946A">SWISS</span></div>
+</a>
+<nav style="display:flex;flex-wrap:wrap;gap:24px;font-size:14px">
+<a href="About.dc.html" style="color:#F4F1EA;text-decoration:none">つなぐ約束</a>
+<a href="Succession.dc.html" style="color:#F4F1EA;text-decoration:none">承継・相続支援</a>
+<a href="Consulting.dc.html" style="color:#F4F1EA;text-decoration:none">経営コンサルティング</a>
+<a href="Independence.dc.html" style="color:#F4F1EA;text-decoration:none">独立開業コース</a>
+<a href="International.dc.html" style="color:#F4F1EA;text-decoration:none">International</a>
+<a href="Main.dc.html#fees" style="color:#F4F1EA;text-decoration:none">料金</a>
+<a href="Contact.dc.html" style="color:#F4F1EA;text-decoration:none">お問い合わせ</a>
+</nav>
+<div style="display:flex;gap:4px;font-size:14px;letter-spacing:.1em">
+<a href="#top" style="padding:6px 10px;background:#B8946A;color:#1B2A44;text-decoration:none">JA</a>
+<a href="#top" style="padding:6px 10px;border:1px solid #3A4A66;color:#F4F1EA;text-decoration:none">EN</a>
+<a href="#top" style="padding:6px 10px;border:1px solid #3A4A66;color:#F4F1EA;text-decoration:none">DE</a>
+</div>
+</div>
+</header>
+<section style="background-color:#1B2A44;color:#F4F1EA;padding:72px 32px 96px">
+<div style="max-width:1100px;margin:0 auto;display:flex;flex-direction:column;gap:20px">
+<p style="margin:0;font-size:14px;color:#9AA3B2"><a href="Main.dc.html" style="color:#9AA3B2">TOP</a>　/　お問い合わせ</p>
+<p style="margin:0;font-size:14px;letter-spacing:.3em;color:#B8946A">CONTACT</p>
+<h1 style="margin:0;font-family:'Noto Serif JP',serif;font-weight:600;font-size:46px;line-height:1.45">お問い合わせ</h1>
+<p style="margin:0;max-width:700px;font-family:'Noto Serif JP',serif;font-size:18px;line-height:2.1;color:#DCD6C8">何を決めればよいか、まだわからなくてもかまいません。いま立っている場所をお聞かせください。答える前に、まず耳を傾けます。</p>
+</div>
+</section>
+<section style="padding:90px 32px"><div style="max-width:760px;margin:0 auto">
+<sc-if value="{{sent}}" hint-placeholder-val="{{ false }}">
+<div style="padding:48px;background:#EAE4D8;border-top:3px solid #B8946A;display:flex;flex-direction:column;gap:12px"><h2 style="margin:0;font-family:'Noto Serif JP',serif;font-size:26px">お問い合わせを受け付けました。</h2><p style="margin:0;font-size:16px">3営業日以内に、担当よりご連絡いたします。</p></div>
+</sc-if>
+<sc-if value="{{notSent}}" hint-placeholder-val="{{ true }}">
+<form style="display:flex;flex-direction:column;gap:24px">
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px">お名前 *<input type="text" style="padding:14px 16px;border:1px solid #C9BEA8;background:#FFFFFF;font-size:16px;font-family:inherit;color:#1B2A44;border-radius:2px"></label>
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px">会社名<input type="text" style="padding:14px 16px;border:1px solid #C9BEA8;background:#FFFFFF;font-size:16px;font-family:inherit;color:#1B2A44;border-radius:2px"></label>
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px">メールアドレス *<input type="email" style="padding:14px 16px;border:1px solid #C9BEA8;background:#FFFFFF;font-size:16px;font-family:inherit;color:#1B2A44;border-radius:2px"></label>
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px">お電話番号<input type="tel" style="padding:14px 16px;border:1px solid #C9BEA8;background:#FFFFFF;font-size:16px;font-family:inherit;color:#1B2A44;border-radius:2px"></label>
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px">ご相談の種類 *<select style="padding:14px 16px;border:1px solid #C9BEA8;background:#FFFFFF;font-size:16px;font-family:inherit;color:#1B2A44;border-radius:2px"><option>事業承継・相続について</option><option>国際相続・海外の資産について</option><option>スイス・リヒテンシュタインの口座について</option><option>経営顧問・TOTONOE ≌ BITO について</option><option>THE TIDE JOURNAL（無料の創刊号）について</option><option>その他</option></select></label>
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px">ご相談の内容 *<textarea rows="7" style="padding:14px 16px;border:1px solid #C9BEA8;background:#FFFFFF;font-size:16px;font-family:inherit;color:#1B2A44;border-radius:2px;resize:vertical"></textarea></label>
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px">BRIGANTIA SWISS をお知りになったきっかけ<select style="padding:14px 16px;border:1px solid #C9BEA8;background:#FFFFFF;font-size:16px;font-family:inherit;color:#1B2A44;border-radius:2px"><option>お知り合いからのご紹介</option><option>税理士・司法書士などからのご紹介</option><option>検索</option><option>その他</option></select></label>
+<label style="display:flex;gap:10px;align-items:center;font-size:15px"><input type="checkbox" style="width:20px;height:20px"><span><a href="Privacy.dc.html">プライバシーポリシー</a>に同意します *</span></label>
+<button type="button" onClick="{{send}}" style="align-self:flex-start;padding:16px 48px;background:#1B2A44;color:#F4F1EA;border:none;font-size:16px;letter-spacing:.1em;cursor:pointer;font-family:inherit">送信する</button>
+<p style="margin:0;font-size:14px;color:#5E5444">English and German are also welcome. ／ Anfragen gern auch auf Deutsch.</p>
+</form>
+</sc-if>
+<div style="margin-top:56px;padding-top:32px;border-top:1px solid #D6CDBB;display:flex;flex-wrap:wrap;gap:16px 48px;font-size:15px">
+<p style="margin:0"><span style="color:#8A6A44">メール</span>　brigantiaswiss@gmail.com</p>
+<p style="margin:0"><span style="color:#8A6A44">お電話</span>　078-862-5887</p>
+<p style="margin:0;color:#5E5444">うかがったお話は、守秘義務のもとで扱います。</p>
+</div>
+</div></section>
+<footer style="background:#141F33;color:#9AA3B2;padding:48px 32px 40px;font-size:14px">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:20px">
+<nav style="display:flex;flex-wrap:wrap;gap:12px 28px">
+<a href="About.dc.html" style="color:#DCD6C8;text-decoration:none">会社概要</a>
+<a href="Contact.dc.html" style="color:#DCD6C8;text-decoration:none">お問い合わせ</a>
+<a href="Privacy.dc.html" style="color:#DCD6C8;text-decoration:none">プライバシーポリシー</a>
+<a href="Tokushoho.dc.html" style="color:#DCD6C8;text-decoration:none">特定商取引法に基づく表記</a>
+</nav>
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;border-top:1px solid #2A3854;padding-top:20px">
+<span>BRIGANTIA SWISS株式会社　〒650-0003 神戸市中央区山本通2丁目13-15</span>
+<span style="font-family:'Cormorant Garamond',serif;font-size:15px;font-style:italic;color:#B8946A">Ein Versprechen, das verbindet.</span>
+</div>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2400}}'>
+class Component extends DCLogic {
+renderVals() {
+const sent = !!(this.state && this.state.sent);
+return { sent: sent, notSent: !sent, send: () => this.setState({ sent: true }) };
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>後継者セルフチェック — BRIGANTIA SWISS</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Noto+Serif+JP:wght@400;600&amp;family=Noto+Sans+JP:wght@400;500&amp;family=Mrs+Saint+Delafield&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F4F1EA}
+a{color:#1B2A44}a:hover{color:#8A6A44}
+</style>
+</helmet>
+<div style="font-family:'Noto Sans JP',sans-serif;color:#1B2A44;background:#F4F1EA;line-height:1.8;font-size:16px">
+
+<header style="background:#1B2A44;color:#F4F1EA">
+<div style="max-width:1200px;margin:0 auto;padding:18px 32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
+<a href="Main.dc.html" style="display:flex;align-items:center;gap:14px;text-decoration:none;color:#F4F1EA">
+<img src="/_blob/918c25d5fc5b9f52cdc9da4032b80c8c" alt="BRIGANTIA グリフィン" style="width:52px;height:46px;object-fit:contain">
+<div style="display:flex;flex-direction:column;line-height:1.2"><span style="font-family:'Cormorant Garamond',serif;font-size:24px;letter-spacing:.18em;font-weight:600">BRIGANTIA</span><span style="font-size:10px;letter-spacing:.4em;color:#B8946A">SWISS</span></div>
+</a>
+<nav style="display:flex;flex-wrap:wrap;gap:24px;font-size:14px">
+<a href="About.dc.html" style="color:#F4F1EA;text-decoration:none">つなぐ約束</a>
+<a href="Succession.dc.html" style="color:#F4F1EA;text-decoration:none">承継・相続支援</a>
+<a href="Consulting.dc.html" style="color:#F4F1EA;text-decoration:none">経営コンサルティング</a>
+<a href="Independence.dc.html" style="color:#F4F1EA;text-decoration:none">独立開業コース</a>
+<a href="International.dc.html" style="color:#F4F1EA;text-decoration:none">International</a>
+<a href="Main.dc.html#fees" style="color:#F4F1EA;text-decoration:none">料金</a>
+<a href="Contact.dc.html" style="color:#F4F1EA;text-decoration:none">お問い合わせ</a>
+</nav>
+<div style="display:flex;gap:4px;font-size:14px;letter-spacing:.1em">
+<a href="#top" style="padding:6px 10px;background:#B8946A;color:#1B2A44;text-decoration:none">JA</a>
+<a href="#top" style="padding:6px 10px;border:1px solid #3A4A66;color:#F4F1EA;text-decoration:none">EN</a>
+<a href="#top" style="padding:6px 10px;border:1px solid #3A4A66;color:#F4F1EA;text-decoration:none">DE</a>
+</div>
+</div>
+</header>
+<section style="background:#1B2A44;color:#F4F1EA;padding:72px 32px 88px">
+<div style="max-width:900px;margin:0 auto;display:flex;flex-direction:column;gap:18px">
+<p style="margin:0;font-size:14px;color:#9AA3B2"><a href="Main.dc.html" style="color:#9AA3B2">TOP</a>　/　後継者セルフチェック</p>
+<p style="margin:0;font-size:14px;letter-spacing:.3em;color:#B8946A">SELF-CHECK FOR SUCCESSORS</p>
+<h1 style="margin:0;font-family:'Noto Serif JP',serif;font-weight:600;font-size:42px;line-height:1.5">承継の準備度を、12の問いで。</h1>
+<p style="margin:0;max-width:700px;font-size:17px;line-height:2;color:#DCD6C8">次の世代を担う方のためのセルフチェックです。暮らし、保険、資産、税、不動産、相続と事業承継の六つの分野から、いま話し合っておきたいところが見えてきます。答えは保存されません。</p>
+</div>
+</section>
+
+<section style="padding:72px 32px 100px">
+<div style="max-width:900px;margin:0 auto;display:flex;flex-direction:column;gap:20px">
+<p style="margin:0;font-size:15px;color:#5E5444">回答済み：{{answered}} / 12</p>
+<sc-for list="{{qs}}" as="q" hint-placeholder-count="12">
+<div style="border:1px solid #D6CDBB;padding:24px 28px;display:flex;flex-direction:column;gap:14px">
+<p style="margin:0;font-size:13px;letter-spacing:.2em;color:#8A6A44">{{q.no}}　{{q.area}}</p>
+<p style="margin:0;font-family:'Noto Serif JP',serif;font-size:18px;line-height:1.7">{{q.text}}</p>
+<div style="display:flex;flex-wrap:wrap;gap:10px">
+<sc-for list="{{q.opts}}" as="o" hint-placeholder-count="3">
+<button type="button" onClick="{{o.pick}}" style="{{o.style}}">{{o.label}}</button>
+</sc-for>
+</div>
+</div>
+</sc-for>
+
+<sc-if value="{{done}}" hint-placeholder-val="{{ false }}">
+<div style="margin-top:24px;background:#1B2A44;color:#F4F1EA;padding:40px;display:flex;flex-direction:column;gap:20px">
+<p style="margin:0;font-size:12px;letter-spacing:.3em;color:#B8946A">RESULT</p>
+<p style="margin:0;font-family:'Noto Serif JP',serif;font-size:26px;font-weight:600">準備度　{{total}} / 24</p>
+<p style="margin:0;font-size:16px;line-height:2;color:#DCD6C8">{{summary}}</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px">
+<sc-for list="{{areas}}" as="a" hint-placeholder-count="6">
+<div style="border-top:2px solid #3A4A66;padding-top:10px;display:flex;justify-content:space-between;gap:12px;font-size:15px"><span>{{a.name}}</span><span style="{{a.style}}">{{a.mark}}</span></div>
+</sc-for>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:8px">
+<a href="Contact.dc.html" style="padding:14px 32px;background:#B8946A;color:#1B2A44;text-decoration:none;letter-spacing:.06em">結果をもとに相談する</a>
+<a href="Succession.dc.html" style="padding:14px 32px;border:1px solid #B8946A;color:#F4F1EA;text-decoration:none;letter-spacing:.06em">承継・相続診断を見る</a>
+</div>
+</div>
+</sc-if>
+<p style="margin:16px 0 0;font-size:14px;color:#5E5444">このチェックは準備の度合いを知るための目安で、税額や法的な判断を示すものではありません。</p>
+</div>
+</section>
+<footer style="background:#141F33;color:#9AA3B2;padding:48px 32px 40px;font-size:14px">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:20px">
+<nav style="display:flex;flex-wrap:wrap;gap:12px 28px">
+<a href="About.dc.html" style="color:#DCD6C8;text-decoration:none">会社概要</a>
+<a href="Contact.dc.html" style="color:#DCD6C8;text-decoration:none">お問い合わせ</a>
+<a href="Privacy.dc.html" style="color:#DCD6C8;text-decoration:none">プライバシーポリシー</a>
+<a href="Tokushoho.dc.html" style="color:#DCD6C8;text-decoration:none">特定商取引法に基づく表記</a>
+</nav>
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;border-top:1px solid #2A3854;padding-top:20px">
+<span>BRIGANTIA SWISS株式会社　〒650-0003 神戸市中央区山本通2丁目13-15</span>
+<span style="font-family:'Cormorant Garamond',serif;font-size:15px;font-style:italic;color:#B8946A">Ein Versprechen, das verbindet.</span>
+</div>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":4000}}'>
+class Component extends DCLogic {
+renderVals() {
+const Q = [
+['ライフプラン','親世代の引退後の暮らしの資金について、家族で話したことがある。'],
+['ライフプラン','会社を継いだあとの、ご自身の収入と暮らしの見通しを描けている。'],
+['リスクと保険','家族の保険が、どこに何件あるか一覧で把握している。'],
+['リスクと保険','経営者にもしものことがあったとき、会社の資金繰りを支える備えがある。'],
+['金融資産','家族の金融資産が、どの金融機関・どの通貨にどれだけあるか把握している。'],
+['金融資産','資産の置き場所が、一つの通貨・一つの国に偏っていないか点検したことがある。'],
+['税','相続税のおおよその見込み額を知っている。'],
+['税','納税の資金をどう用意するか、方針がある。'],
+['不動産','会社と家族が持つ不動産の名義と評価を把握している。'],
+['不動産','事業用と個人用の不動産の線引きが整理されている。'],
+['相続・事業承継','自社の株式が、誰にどれだけあるか把握している。'],
+['相続・事業承継','遺言や家族信託など、親の意思を形にする準備が進んでいる。']
+];
+const L = [['はい',2],['一部',1],['いいえ・わからない',0]];
+const ans = (this.state && this.state.ans) || {};
+const base = 'padding:10px 20px;font-size:15px;font-family:inherit;cursor:pointer;border:1px solid #1B2A44;min-height:44px;';
+const qs = Q.map((q, i) => ({
+  no: 'Q' + (i + 1), area: q[0], text: q[1],
+  opts: L.map((l) => ({
+    label: l[0],
+    style: base + (ans[i] === l[1] ? 'background:#1B2A44;color:#F4F1EA;' : 'background:#F4F1EA;color:#1B2A44;'),
+    pick: () => { const n = Object.assign({}, ans); n[i] = l[1]; this.setState({ ans: n }); }
+  }))
+}));
+const keys = Object.keys(ans);
+const done = keys.length === Q.length;
+let total = 0; keys.forEach((k) => { total += ans[k]; });
+const names = ['ライフプラン','リスクと保険','金融資産','税','不動産','相続・事業承継'];
+const areas = names.map((nm, j) => {
+  const sc = (ans[j*2] || 0) + (ans[j*2+1] || 0);
+  const weak = sc <= 2;
+  return { name: nm, mark: weak ? 'まず話し合いたい' : '整いつつあります', style: weak ? 'color:#B8946A;font-weight:600' : 'color:#DCD6C8' };
+});
+const weakCount = areas.filter((a) => a.mark === 'まず話し合いたい').length;
+const summary = weakCount === 0 ? '六つの分野とも、準備が進んでいます。次は、ご家族全員で同じ地図を共有する段階です。' : 'まず話し合いたい分野が ' + weakCount + ' つあります。どこから手をつけるかを決めるのが、承継・相続診断の役目です。';
+return { qs: qs, answered: keys.length, done: done, total: total, areas: areas, summary: summary };
+}
+}
+</script>
+</body>
+</html>

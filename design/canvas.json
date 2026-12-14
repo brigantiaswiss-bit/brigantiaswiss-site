@@ -1,0 +1,139 @@
+{
+ "v": 3,
+ "attachments": {},
+ "boards": {
+  "About.dc.html": {
+   "expand": "fill",
+   "h": 5200,
+   "is_interactive": true,
+   "title": "About（日本語）",
+   "w": 1440,
+   "x": 7600,
+   "y": 0
+  },
+  "Consulting.dc.html": {
+   "expand": "fill",
+   "h": 4900,
+   "is_interactive": true,
+   "title": "経営コンサルティング（日本語）",
+   "w": 1440,
+   "x": 4560,
+   "y": 0
+  },
+  "International.dc.html": {
+   "expand": "fill",
+   "h": 4800,
+   "is_interactive": true,
+   "title": "International（日本語）",
+   "w": 1440,
+   "x": 3040,
+   "y": 0
+  },
+  "Main.dc.html": {
+   "expand": "fill",
+   "h": 8300,
+   "is_interactive": true,
+   "title": "TOP（日本語）",
+   "w": 1440,
+   "x": 0,
+   "y": 0
+  },
+  "Succession.dc.html": {
+   "expand": "fill",
+   "h": 5500,
+   "is_interactive": true,
+   "title": "事業承継・相続支援（日本語）",
+   "w": 1440,
+   "x": 1520,
+   "y": 0
+  },
+  "TideJournal.dc.html": {
+   "expand": "fill",
+   "h": 7600,
+   "is_interactive": true,
+   "title": "THE TIDE JOURNAL（日本語）",
+   "w": 1440,
+   "x": 6080,
+   "y": 0
+  },
+  "Totonoe.dc.html": {
+   "x": 9120,
+   "y": 0,
+   "w": 1440,
+   "h": 8200,
+   "title": "TOTONOE ≌ BITO（日本語）",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Contact.dc.html": {
+   "x": 10640,
+   "y": 0,
+   "w": 1440,
+   "h": 2400,
+   "title": "お問い合わせ（日本語）",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Privacy.dc.html": {
+   "x": 12160,
+   "y": 0,
+   "w": 1440,
+   "h": 5600,
+   "title": "プライバシーポリシー（日本語）",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Tokushoho.dc.html": {
+   "x": 13680,
+   "y": 0,
+   "w": 1440,
+   "h": 2600,
+   "title": "特定商取引法に基づく表記（日本語）",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "SelfCheck.dc.html": {
+   "x": 15200,
+   "y": 0,
+   "w": 1440,
+   "h": 4000,
+   "title": "後継者セルフチェック（日本語）",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Independence.dc.html": {
+   "x": 16720,
+   "y": 0,
+   "w": 1440,
+   "h": 5600,
+   "title": "独立開業コース（日本語）",
+   "expand": "fill",
+   "is_interactive": true
+  }
+ },
+ "createdOnFiles": {
+  "at": "2026-11-27T00:00:00Z",
+  "v": 1
+ },
+ "designSystems": [],
+ "launch": {
+  "view": "canvas"
+ },
+ "notes": {},
+ "order": [
+  "Main.dc.html",
+  "Succession.dc.html",
+  "International.dc.html",
+  "Consulting.dc.html",
+  "TideJournal.dc.html",
+  "About.dc.html",
+  "Totonoe.dc.html",
+  "Contact.dc.html",
+  "Privacy.dc.html",
+  "Tokushoho.dc.html",
+  "SelfCheck.dc.html",
+  "Independence.dc.html"
+ ],
+ "pages": [],
+ "title": "BRIGANTIA SWISS 公式サイト"
+}
